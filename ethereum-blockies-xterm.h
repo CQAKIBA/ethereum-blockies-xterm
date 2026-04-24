@@ -26,7 +26,7 @@
 #define XTERM_ETHEREUM_BLOCKIES_H
 
 /*
- * xterm_ethereum_blockies.h
+ * ethereum-blockies-xterm.h
  *
  * Embedded-friendly Ethereum Blockies generator for xterm-style ANSI terminals
  * and arbitrary seed strings, with ANSI terminal rendering helpers.
@@ -44,7 +44,7 @@
  * Typical use:
  *
  *   #define XTERM_ETHEREUM_BLOCKIES_IMPLEMENTATION
- *   #include "xterm_ethereum_blockies.h"
+ *   #include "ethereum-blockies-xterm.h"
  *
  *   uint8_t image[8 * 8];
  *   mb_blockies_t b;
@@ -59,7 +59,7 @@
  *   cc -x c -std=c99 -Wall -Wextra -pedantic \
  *      -DXTERM_ETHEREUM_BLOCKIES_IMPLEMENTATION \
  *      -DXTERM_ETHEREUM_BLOCKIES_TEST_MAIN \
- *      xterm_ethereum_blockies.h -lm -o blockies
+ *      ethereum-blockies-xterm.h -lm -o blockies
  */
 
 #include <stddef.h>

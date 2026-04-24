@@ -1,8 +1,8 @@
 [日本語版](/README_ja.md)
 
-# xterm_ethereum_blockies
+# ethereum-blockies-xterm
 
-`xterm_ethereum_blockies` is a small single-header C library and test CLI for generating JavaScript-compatible Ethereum-style Blockies and rendering them in xterm-style ANSI terminals.
+`ethereum-blockies-xterm` is a small single-header C library and test CLI for generating JavaScript-compatible Ethereum-style Blockies and rendering them in xterm-style ANSI terminals.
 
 It is designed for embedded and terminal-oriented use cases:
 
@@ -16,16 +16,16 @@ It is designed for embedded and terminal-oriented use cases:
 
 ## Files
 
-- `xterm_ethereum_blockies.h` — single-header library and optional test CLI
-- `build.sh` — helper script to build the CLI on Unix-like systems
+- `ethereum-blockies-xterm.h` — single-header library and optional test CLI
+- `build_linux.sh` — helper script to build the CLI on Unix-like systems
 - `build_windows.sh` — MinGW cross-build helper from Unix-like systems
 - `build_windows.bat` — GCC/MinGW build helper on Windows
 
 ## Build
 
 ```bash
-chmod +x build.sh
-./build.sh
+chmod +x build_linux.sh
+./build_linux.sh
 ```
 
 The script builds this executable by default:
@@ -37,7 +37,7 @@ The script builds this executable by default:
 You can also choose a different output name:
 
 ```bash
-./build.sh teb
+./build_linux.sh teb
 ```
 
 ## Direct build command
@@ -46,7 +46,7 @@ You can also choose a different output name:
 cc -x c -std=c99 -Wall -Wextra -pedantic \
   -DXTERM_ETHEREUM_BLOCKIES_IMPLEMENTATION \
   -DXTERM_ETHEREUM_BLOCKIES_TEST_MAIN \
-  xterm_ethereum_blockies.h -lm -o blockies
+  ethereum-blockies-xterm.h -lm -o blockies
 ```
 
 ## CLI usage
@@ -93,7 +93,7 @@ output:
 
 ```c
 #define XTERM_ETHEREUM_BLOCKIES_IMPLEMENTATION
-#include "xterm_ethereum_blockies.h"
+#include "ethereum-blockies-xterm.h"
 
 uint8_t image[8 * 8];
 mb_blockies_t ctx;
