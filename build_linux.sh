@@ -2,7 +2,7 @@
 set -eu
 
 OUT="${1:-blockies}"
-SRC="xterm_ethereum_blockies.h"
+SRC="ethereum-blockies-xterm.h"
 
 if [ ! -f "$SRC" ]; then
   echo "error: $SRC not found in current directory" >&2

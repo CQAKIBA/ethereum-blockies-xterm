@@ -1,6 +1,6 @@
-# xterm_ethereum_blockies
+# ethereum-blockies-xterm
 
-`xterm_ethereum_blockies` は、JavaScript互換の Ethereum系 Blockies を生成し、xterm系 ANSI ターミナルへ表示するための、単一ヘッダ構成の小さな C ライブラリ兼テスト用CLIです。
+`ethereum-blockies-xterm` は、JavaScript互換の Ethereum系 Blockies を生成し、xterm系 ANSI ターミナルへ表示するための、単一ヘッダ構成の小さな C ライブラリ兼テスト用CLIです。
 
 組み込み機器や端末表示用途を想定しており、次の特徴があります。
 
@@ -14,16 +14,16 @@
 
 ## 同梱ファイル
 
-- `xterm_ethereum_blockies.h` — 単一ヘッダライブラリ本体と、オプションのテストCLI
-- `build.sh` — Unix系環境向けのビルドスクリプト
+- `ethereum-blockies-xterm.h` — 単一ヘッダライブラリ本体と、オプションのテストCLI
+- `build_linux.sh` — Unix系環境向けのビルドスクリプト
 - `build_windows.sh` — Unix系環境から MinGW で Windows 向けクロスビルド
 - `build_windows.bat` — Windows 上で GCC/MinGW を使ってビルド
 
 ## ビルド方法
 
 ```bash
-chmod +x build.sh
-./build.sh
+chmod +x build_linux.sh
+./build_linux.sh
 ```
 
 デフォルトでは次の実行ファイルが生成されます。
@@ -35,7 +35,7 @@ chmod +x build.sh
 出力ファイル名を変えたい場合:
 
 ```bash
-./build.sh teb
+./build_linux.sh teb
 ```
 
 ## 直接ビルドする場合
@@ -44,7 +44,7 @@ chmod +x build.sh
 cc -x c -std=c99 -Wall -Wextra -pedantic \
   -DXTERM_ETHEREUM_BLOCKIES_IMPLEMENTATION \
   -DXTERM_ETHEREUM_BLOCKIES_TEST_MAIN \
-  xterm_ethereum_blockies.h -lm -o blockies
+  ethereum-blockies-xterm.h -lm -o blockies
 ```
 
 ## CLIの使い方
@@ -91,7 +91,7 @@ output:
 
 ```c
 #define XTERM_ETHEREUM_BLOCKIES_IMPLEMENTATION
-#include "xterm_ethereum_blockies.h"
+#include "ethereum-blockies-xterm.h"
 
 uint8_t image[8 * 8];
 mb_blockies_t ctx;

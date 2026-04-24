@@ -4,7 +4,7 @@ setlocal
 set "OUT=%~1"
 if "%OUT%"=="" set "OUT=blockies.exe"
 
-set "SRC=xterm_ethereum_blockies.h"
+set "SRC=ethereum-blockies-xterm.h"
 
 if not exist "%SRC%" (
   echo error: %SRC% not found in current directory 1>&2

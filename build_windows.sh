@@ -2,7 +2,7 @@
 set -eu
 
 OUT="${1:-blockies.exe}"
-SRC="xterm_ethereum_blockies.h"
+SRC="ethereum-blockies-xterm.h"
 CC_BIN="${CC_BIN:-x86_64-w64-mingw32-gcc}"
 
 if [ ! -f "$SRC" ]; then
